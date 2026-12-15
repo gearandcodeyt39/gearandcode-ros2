@@ -1,8 +1,8 @@
 # Install ROS 2 Jazzy Jalisco on Ubuntu 24.04
 
-[![Video thumbnail](thumbnail.png)](PASTE-YOUR-VIDEO-LINK)
+[![Video](https://youtu.be/UsU-Ao3Be-E?si=IGWKgid9YGVMODnG)](PASTE-YOUR-VIDEO-LINK)
 
-Commands for the [GearAndCode video](PASTE-YOUR-VIDEO-LINK), based on the [official ROS 2 guide](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html).
+Commands for the [GearAndCode video](https://youtu.be/UsU-Ao3Be-E?si=IGWKgid9YGVMODnG), based on the [official ROS 2 guide](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html).
 
 ## Requirements
 
