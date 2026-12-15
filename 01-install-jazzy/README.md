@@ -90,14 +90,6 @@ ros2 run demo_nodes_py listener
 
 The talker prints `Publishing` and the listener prints `I heard`. Press `Ctrl+C` to stop.
 
-## Common problems
-
-| Problem | Fix |
-|---|---|
-| `ros2: command not found` | Run `source /opt/ros/jazzy/setup.bash` |
-| `Unable to locate package ros-jazzy-desktop` | Check you are on Ubuntu 24.04, repeat step 3, then `sudo apt update` |
-| Dependency conflicts with `ros-dev-tools` | Add `noble-updates` and `noble-backports` as shown in step 4 |
-
 ## Uninstall
 
 ```bash
